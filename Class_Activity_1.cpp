@@ -30,10 +30,12 @@ public:
         cout << "Dog Name: " << name << endl;
         cout << "Dog Age: " << age << endl;
         cout << "Dog Breed: " << breed << endl;
-        cout << "Car mileage: " << mileage << endl;
-        cout << "Car Price: " << price << endl;
+       
     }
-
+    string bark()
+    {
+        cout << "Woof! Woof!";
+    }
 };
 
 
@@ -48,7 +50,7 @@ int main()
 
     dog1.setData("Spot", 9, "Labrador");
     dog1.displayData();
-
+    dog1.bark();
 
     // string a;
     // string b;
