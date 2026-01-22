@@ -1,20 +1,72 @@
-// Class_Activity_1.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+// Jade Black
+// 1/22/2026
+// Activity 1
 
 #include <iostream>
+#include <string>
+using namespace std;
+
+class Dog {
+
+private:
+    //member variables or data member
+    string name;
+    int age;
+    string breed;
+    
+
+public:
+    // member function
+    void setData(string dogName, int dogAge, string dogBreed) {
+        name = dogName;
+        age = dogAge;
+        breed = dogBreed;
+        
+    }
+    
+    void displayData()
+    {
+        cout << "*****Dog Class Program *****" << endl << endl;
+        cout << "Dog Name: " << name << endl;
+        cout << "Dog Age: " << age << endl;
+        cout << "Dog Breed: " << breed << endl;
+        cout << "Car mileage: " << mileage << endl;
+        cout << "Car Price: " << price << endl;
+    }
+
+};
+
+
+
+
+
 
 int main()
+
 {
-    std::cout << "Hello World!\n";
+    Dog dog1; //objects are nothing but varibale of type class
+
+    dog1.setData("Spot", 9, "Labrador");
+    dog1.displayData();
+
+
+    // string a;
+    // string b;
+    // string c;
+    // float d;
+    // double e;
+
+    // cout << "Enter data for company_name" << endl;
+    // cin >> a;
+    // cout << "Enter data for model" << endl;
+    // cin >> b;
+    // cout << "Enter data for fuel type" << endl;
+    // cin >> c;
+    // cout << "Enter data for mileage" << endl;
+    // cin >> d;
+    // cout << "Enter data for price" << endl;
+    // cin >> e;
+    // car1.setData(a,b,c,d,e);
+    // car1.displayData();
+    return 0;
 }
-
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
