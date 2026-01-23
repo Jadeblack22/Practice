@@ -32,7 +32,7 @@ public:
         cout << "Dog Breed: " << breed << endl;
        
     }
-    string bark()
+    void bark()
     {
         cout << "Woof! Woof!";
     }
@@ -52,23 +52,6 @@ int main()
     dog1.displayData();
     dog1.bark();
 
-    // string a;
-    // string b;
-    // string c;
-    // float d;
-    // double e;
-
-    // cout << "Enter data for company_name" << endl;
-    // cin >> a;
-    // cout << "Enter data for model" << endl;
-    // cin >> b;
-    // cout << "Enter data for fuel type" << endl;
-    // cin >> c;
-    // cout << "Enter data for mileage" << endl;
-    // cin >> d;
-    // cout << "Enter data for price" << endl;
-    // cin >> e;
-    // car1.setData(a,b,c,d,e);
-    // car1.displayData();
+    
     return 0;
 }
